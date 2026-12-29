@@ -31,10 +31,10 @@
     default_layer {
       label = "Default";
       bindings = <
-        &kp TAB        &td0    &kp W &kp E    &kp R    &kp T      &kp Y   &kp U     &kp I     &kp O   &kp P      &kp BSLH
+        &kp TAB        &td0    &kp W   &kp E    &kp R    &kp T      &kp Y   &kp U     &kp I     &kp O   &kp P      &kp BSLH
         &mt LCTRL BSPC &lt 1 A &lt 5 S &kp D    &kp F    &kp G      &kp H   &kp J     &kp K     &kp L   &lt 2 SEMI &kp SQT
-        &kp LSHFT      &lt 3 Z &kp X &kp C    &kp V    &kp B      &kp N   &kp M     &kp COMMA &kp DOT &kp FSLH   &kp RSHFT
-                                     &kp LALT &kp LGUI &kp SPACE  &kp RET &kp RGUI  &kp RALT
+        &kp LSHFT      &lt 3 Z &kp X   &kp C    &kp V    &kp B      &kp N   &kp M     &kp COMMA &kp DOT &kp FSLH   &kp RSHFT
+                                       &kp LALT &kp LGUI &kp SPACE  &kp RET &kp RGUI  &kp RALT
       >;
     };
 
@@ -71,10 +71,10 @@
     gaming_layer {
         label = "Gaming";
         bindings = <
-            &kp TAB        &kp Q &kp W &kp E &kp R    &kp T      &kp Y   &kp U     &kp I     &kp O   &kp P    &kp BSPC
-            &mt LCTRL BSPC &kp A &kp S &kp D &kp F    &kp G      &kp H   &kp J     &kp K     &kp L   &kp SEMI &kp SQT
-            &kp LSHFT      &kp Z &kp X &kp C &kp V    &kp B      &kp N   &kp M     &kp COMMA &kp DOT &kp FSLH &kp ESC
-                                       &td1  &kp LGUI &kp SPACE  &kp RET &kp RGUI  &kp RALT
+            &kp TAB        &kp Q &kp W &kp E     &kp R    &kp T      &kp Y   &kp U     &kp I     &kp O   &kp P    &kp BSPC
+            &mt LCTRL BSPC &kp A &kp S &kp D     &kp F    &kp G      &kp H   &kp J     &kp K     &kp L   &kp SEMI &kp SQT
+            &kp LSHFT      &kp Z &kp X &kp C     &kp V    &kp B      &kp N   &kp M     &kp COMMA &kp DOT &kp FSLH &kp ESC
+                                       &kp LALT  &kp LGUI &kp SPACE  &kp RET &kp RGUI  &td1
         >;
     };
 
